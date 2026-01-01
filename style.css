@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(img.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+    color: #2A2A2A;
+}
+
+.container {
+    position: relative;
+    background-color: #a5ccd8;
+    padding: 50px 60px;
+    border-radius: 20px;
+    width: 23vw;
+    height: 80vh;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.12);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.list ul li {
+    list-style: none;
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: rgb(52, 72, 128);
+    font-size: 50px;
+}
+
+#weatherForm input {
+    padding: 5px 5px;
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #D8D4F8;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#weatherForm input:focus {
+    border-color: #6C63FF;
+    box-shadow: 0 0 5px rgba(108, 99, 255, 0.4);
+}
+
+#weatherForm button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #6C63FF;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#weatherForm button:hover {
+    background-color: #5750d4;
+}
+
+.city {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 29px;
+    font-weight: 300;
+    color: rgb(52, 72, 128);
+}
+
+.box p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+    color: rgb(47, 61, 102);
+}
+
+.logo img {
+    position: absolute;
+    left: 40%;
+    top: 50%;
+    width: 80px;
+    height: 80px;
+}
+
+.list {
+    position: absolute;
+    top: 70%;
+    font-size: 18px;
+    color: rgb(47, 61, 102);
+    font-weight: 550;
+    font-size: 20px;
+}
+.list ul li {
+    margin: 10px 0;
+}
+.value{
+position: absolute;
+left: 150%;
+}
